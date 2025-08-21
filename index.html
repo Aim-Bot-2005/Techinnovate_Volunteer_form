@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHINNOVATE - BVCOE Robotics Society</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+                            <div class="nav-logo">
+                    <img src="logo.png" alt="TECHINNOVATE Logo" class="logo-img">
+                    <span class="logo-text">TECHINNOVATE</span>
+                </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                                        <li><a href="#join" class="nav-link">Join Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="circuit-pattern"></div>
+            <div class="floating-robots">
+                <div class="robot robot-1"></div>
+                <div class="robot robot-2"></div>
+                <div class="robot robot-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">TECHINNOVATE</span>
+                </h1>
+                <p class="hero-subtitle">Bharati Vidyapeeth College of Engineering</p>
+                <p class="hero-description">Pioneering the Future of Robotics & Technology</p>
+                <div class="hero-buttons">
+                    <a href="#join" class="btn btn-primary">Join Our Society</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="settings-container">
+                    <div class="setting setting-1">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="setting setting-2">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="setting setting-3">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="setting setting-4">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="setting setting-5">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="setting setting-6">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Join Section with Google Form -->
+    <section id="join" class="join">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Join Our Society</h2>
+                <p class="section-subtitle">Be part of the future of robotics and technology</p>
+            </div>
+            <div class="join-content">
+                <div class="form-container">
+                    <!-- Google Form connected - Form ID: 1FAIpQLSdzpB3pIaHRaH12GnVnfLxkRcOsMYUVzRrbnzgjshUUdFCISA -->
+                    <form class="join-form" id="joinForm">
+                        <!-- Personal Information Section -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <i class="fas fa-user"></i>
+                                Personal Information
+                            </h3>
+                            
+                            <div class="form-group">
+                                <label for="fullName">FULL Name *</label>
+                                <input type="text" id="fullName" name="entry.1375978796" required placeholder="Enter your full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="branch">BRANCH *</label>
+                                <select id="branch" name="entry.239972610" required>
+                                    <option value="">Select Branch</option>
+                                    <option value="Computer Science Engineering">Computer Science Engineering</option>
+                                    <option value="Computer Science Engineering (AI/ML)">Computer Science Engineering (AI/ML)</option>
+                                    <option value="Information Technology">Information Technology</option>
+                                    <option value="Electronics & Communication Engineering">Electronics & Communication Engineering</option>
+                                    <option value="Electrical & Electronics Engineering">Electrical & Electronics Engineering</option>
+                                    <option value="Instrumentation & Control Engineering">Instrumentation & Control Engineering</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="year">YEAR *</label>
+                                <select id="year" name="entry.1619717035" required>
+                                    <option value="">Select Year</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="entry.1604746565" required placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+
+                        <!-- Team Selection Section -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <i class="fas fa-users"></i>
+                                Team Selection
+                            </h3>
+                            
+                            <div class="form-group">
+                                <label for="interests">Preferred options (provide 2 preferences) *</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="EM Team">
+                                        <span class="checkmark"></span>
+                                        Event Management Team
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="Technical Team">
+                                        <span class="checkmark"></span>
+                                        Technical Team
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="Design Team">
+                                        <span class="checkmark"></span>
+                                        Design Team
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="Social Media & Event Coverage Team">
+                                        <span class="checkmark"></span>
+                                        Social Media & Event Coverage Team
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="Sponsorship Team">
+                                        <span class="checkmark"></span>
+                                        Sponsorship Team
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="Content and Documentation Team">
+                                        <span class="checkmark"></span>
+                                        Content and Documentation Team
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="entry.998193003" value="Video Editing Team">
+                                        <span class="checkmark"></span>
+                                        Video Editing Team
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Application Details Section -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <i class="fas fa-file-alt"></i>
+                                Application Details
+                            </h3>
+                            
+                            <div class="form-group">
+                                <label for="motivation">Why should you be selected for that position? *</label>
+                                <textarea id="motivation" name="entry.804257283" rows="3" required placeholder="Explain your qualifications, skills, and why you're the best fit for this role..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="experience">Do you have any prior experience in this department? *</label>
+                                <textarea id="experience" name="entry.1025821786" rows="4" required placeholder="Describe any relevant experience, projects, or skills that make you suitable..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="photoLink">Google drive link of your photo</label>
+                                <input type="url" id="photoLink" name="entry.1310789224" placeholder="https://drive.google.com/file/d/...">
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">
+                                <span class="btn-text">Submit Application</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                    Submitting...
+                                </span>
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Thank You Card (Hidden by default) -->
+                    <div class="thank-you-card" id="thankYouCard" style="display: none;">
+                        <div class="thank-you-content">
+                            <div class="success-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h2 class="thank-you-title">Thank You!</h2>
+                            <p class="thank-you-message">
+                                Your application has been submitted successfully! 🎉<br>
+                                We're excited to have you join TECHINNOVATE.
+                            </p>
+                            <div class="whatsapp-section">
+                                <h3>Join Our WhatsApp Group</h3>
+                                <p>Get connected with fellow members and stay updated with all the latest events, workshops, and opportunities!</p>
+                                <a href="https://chat.whatsapp.com/IxFgYyfEJbyI0R19QEyBr5?mode=ac_t" target="_blank" class="whatsapp-btn">
+                                    <i class="fab fa-whatsapp"></i>
+                                    Join WhatsApp Group
+                                </a>
+                                <p class="whatsapp-note">Click the button above to join our official WhatsApp group for further information and updates.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About TECHINNOVATE</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Empowering Tomorrow's Innovators Today</h3>
+                    <p>TECHINNOVATE is the premier robotics and technology society at Bharati Vidyapeeth College of Engineering (BVCOE). We are passionate about innovation, automation, and pushing the boundaries of what's possible in robotics.</p>
+                    
+                    <div class="main-points">
+                        <div class="points-container">
+                            <div class="point-item">
+                                <i class="fas fa-rocket"></i>
+                                <span>Drive Technological Innovation</span>
+                            </div>
+                            <div class="point-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Empower Student Creativity: Nurture Innovation and Experimentation</span>
+                            </div>
+                            <div class="point-item">
+                                <i class="fas fa-handshake"></i>
+                                <span>Forge Industry Partnerships</span>
+                            </div>
+                            <div class="point-item">
+                                <i class="fas fa-seedling"></i>
+                                <span>Incubate Tech Startups</span>
+                            </div>
+                            <div class="point-item">
+                                <i class="fas fa-microscope"></i>
+                                <span>Advance Research Impact</span>
+                            </div>
+                            <div class="point-item">
+                                <i class="fas fa-flask"></i>
+                                <span>An Experimental Learning Hub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="events-section">
+                        <h3>Our Signature Events</h3>
+                        <div class="events-grid">
+                            <div class="event-card">
+                                <div class="event-icon">
+                                    <i class="fas fa-drone"></i>
+                                </div>
+                                <h4>Drone-It-Yourself Workshop</h4>
+                                <p>Build and program your own drone from scratch</p>
+                            </div>
+                            
+                            <div class="event-card">
+                                <div class="event-icon">
+                                    <i class="fas fa-microchip"></i>
+                                </div>
+                                <h4>Sensor Integration Workshop</h4>
+                                <p>Learn to integrate various sensors for smart systems</p>
+                            </div>
+                            
+                            <div class="event-card">
+                                <div class="event-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <h4>Friday Series</h4>
+                                <p>Weekly tech talks and hands-on sessions</p>
+                            </div>
+                            
+                            <div class="event-card">
+                                <div class="event-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <h4>DVD (BVEST)</h4>
+                                <p>Annual robotics competition and showcase</p>
+                            </div>
+                            
+                            <div class="event-card">
+                                <div class="event-icon">
+                                    <i class="fas fa-circuit-board"></i>
+                                </div>
+                                <h4>PCB Workshop</h4>
+                                <p>Design and fabricate custom circuit boards</p>
+                            </div>
+                            
+                            <div class="event-card">
+                                <div class="event-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h4>Projectathon</h4>
+                                <p>Intensive project building and coding marathon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="TECHINNOVATE Logo" class="footer-logo-img">
+                    <span>TECHINNOVATE</span>
+                </div>
+                <p class="footer-text">© TECHINNOVATE - BVCOE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/your-kit-code.js" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
